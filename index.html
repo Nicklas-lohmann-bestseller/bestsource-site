@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BESTSOURCE</title>
+<meta name="description" content="BESTSOURCE – independent sourcing and supply chain company. New website coming soon.">
+<meta name="theme-color" content="#3D3935">
+</head>
+<body>
+<style>
+  html, body { margin: 0; background: #3D3935; }
+  .bs-page {
+    --bs-bg: #3D3935;        /* same dark as Merchland */
+    --bs-light: #EEEAE6;     /* warm off-white, tuned to the dark background */
+    --bs-text: #C9C3BA;      /* muted warm grey for body copy */
+    box-sizing: border-box;
+    min-height: 100vh;
+    background: var(--bs-bg);
+    color: var(--bs-text);
+    font-family: Calibri, Carlito, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    align-items: center;
+    padding: 6rem 6vw;
+    gap: 4rem;
+    -webkit-font-smoothing: antialiased;
+  }
+  .bs-page *, .bs-page *::before, .bs-page *::after { box-sizing: border-box; }
+  .bs-mark { display: flex; justify-content: center; align-self: start; padding-top: 17vh; }
+  .bs-content { max-width: 32rem; display: flex; flex-direction: column; min-height: 70vh; justify-content: center; gap: 3rem; }
+  .bs-title {
+    font-family: Georgia, "Times New Roman", serif; font-weight: 400;
+    font-size: clamp(2.6rem, 5.6vw, 6rem); letter-spacing: .03em;
+    color: var(--bs-light); margin: 0; line-height: 1;
+  }
+  .bs-body p { font-size: 1.25rem; line-height: 1.45; margin: 0 0 1.3rem; }
+  .bs-body p:last-child { margin-bottom: 0; }
+  .bs-contact {
+    border-top: 1px solid rgba(238,234,230,.22); padding-top: 1.1rem;
+    display: flex; justify-content: space-between; align-items: flex-start; gap: 1.5rem;
+  }
+  .bs-name { font-weight: 700; font-size: 1.25rem; color: var(--bs-light); margin: 0; }
+  .bs-role { font-size: 1.25rem; margin: .2rem 0 0; }
+  .bs-link {
+    font-weight: 700; font-size: 1.25rem; color: var(--bs-light);
+    text-decoration: none; white-space: nowrap; display: inline-flex; align-items: center; gap: .45rem;
+  }
+  .bs-link svg { width: .85em; height: .85em; transition: transform .2s ease; }
+  .bs-link:hover svg { transform: translate(2px,-2px); }
+  .bs-link:hover { color: #FFFFFF; }
+  @media (max-width: 860px) {
+    .bs-page { grid-template-columns: 1fr; align-content: start; padding: 3.5rem 7vw; gap: 3rem; }
+    .bs-mark { justify-content: flex-start; padding-top: 0; }
+    .bs-content { min-height: 0; gap: 2.5rem; }
+    .bs-body p { font-size: 1.1rem; }
+    .bs-contact { flex-direction: column; }
+  }
+</style>
+
+<main class="bs-page">
+  <div class="bs-mark">
+    <h1 class="bs-title">BESTSOURCE</h1>
+  </div>
+
+  <div class="bs-content">
+
+    <div class="bs-body">
+      <p>We are an independent sourcing and supply chain company, founded on decades of hands-on experience in the global fashion industry.</p>
+      <p>We bring that experience, expertise and global sourcing network to other brands and businesses, helping them navigate the complexities of international production and supply chains. Global knowledge. Practical solutions.</p>
+    </div>
+
+    <div class="bs-body">
+      <p>Right now, we are building our new website – and we are excited to share it with you soon. In the meantime, please reach out to Michael W. Schultze, who is ready to help.</p>
+    </div>
+
+    <div>
+      <div class="bs-contact">
+        <div>
+          <p class="bs-name">Michael W. Schultze</p>
+          <p class="bs-role">CEO</p>
+        </div>
+        <a class="bs-link" href="mailto:EMAIL@bestsource-solutions.com">Get in touch
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</main>
+</body>
+</html>
